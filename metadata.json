@@ -1,0 +1,5 @@
+{
+  "name": "ClassManager Pro",
+  "description": "A comprehensive class management system for digitizing student records, committee lists, work plans, meeting minutes, and more. Features printable reports and data persistence.",
+  "requestFramePermissions": []
+}
